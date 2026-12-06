@@ -1,0 +1,6 @@
+LOST|101|Blue Milton Bottle|Personal Accessories|Blue stainless steel bottle|Computer Lab 2|2026-11-01|RETURNED|alice@college.edu
+FOUND|102|Milton Water Bottle|Personal Accessories|Blue metallic bottle found on desk|Computer Lab 2|2026-11-01|RETURNED|Admin Office Desk
+LOST|103|Black Leather Wallet|ID Cards & Documents|Contains College ID Card, Aadhaar card, and 500 cash|Cafeteria 1st Floor|2026-11-01|RETURNED|rahul@college.edu / 9876501234
+FOUND|104|Leather Wallet|ID Cards & Documents|Black gents wallet found on corner table|Cafeteria|2026-11-01|RETURNED|Campus Security Main Gate
+LOST|105|blue water bottle|Personal Accessories|i found the blue color water bobble near lab|near lab|2026-05-27|RETURNED|8971381424
+LOST|106|green pen|Books & Stationery|green , rorito|near parking|2026-11-1|ACTIVE|8971352525

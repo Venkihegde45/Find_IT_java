@@ -1,0 +1,29 @@
+==================================================
+      FINDIT - CAMPUS LOST & FOUND REPORT         
+==================================================
+Total Reports: 6
+
+--------------------------------------------------
+1. MISSING ITEMS (ACTIVE LOST REPORTS): 1
+--------------------------------------------------
+- #106 | green pen | Category: Books & Stationery | Lost At: near parking | Date: 2026-11-1 | Description: green , rorito | Contact: 8971352525
+
+--------------------------------------------------
+2. FOUND ITEMS (ACTIVE FOUND REPORTS): 0
+--------------------------------------------------
+(None)
+
+--------------------------------------------------
+3. POSSIBLE MATCHES: 0
+--------------------------------------------------
+(None)
+
+--------------------------------------------------
+4. RETURNED / RESOLVED ITEMS: 5
+--------------------------------------------------
+- [LOST #101] Blue Milton Bottle (Personal Accessories) - Status: RETURNED | Contact: alice@college.edu | Location: Computer Lab 2 | Date: 2026-11-01
+- [FOUND #102] Milton Water Bottle (Personal Accessories) - Status: RETURNED | Kept At: Admin Office Desk | Location: Computer Lab 2 | Date: 2026-11-01
+- [LOST #103] Black Leather Wallet (ID Cards & Documents) - Status: RETURNED | Contact: rahul@college.edu / 9876501234 | Location: Cafeteria 1st Floor | Date: 2026-11-01
+- [FOUND #104] Leather Wallet (ID Cards & Documents) - Status: RETURNED | Kept At: Campus Security Main Gate | Location: Cafeteria | Date: 2026-11-01
+- [LOST #105] blue water bottle (Personal Accessories) - Status: RETURNED | Contact: 8971381424 | Location: near lab | Date: 2026-05-27
+==================================================
